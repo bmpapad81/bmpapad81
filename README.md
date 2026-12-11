@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Babis-Marios Papadopoulos — indie developer. Papyros for PDFs on Windows, Akordio for chords on Android.">
+    <img src="assets/hero-light.svg" width="100%" alt="Babis-Marios Papadopoulos — indie developer. Papyros for PDFs, Akordio for chords. On Windows and Android.">
   </picture>
 </p>
 
@@ -21,7 +21,7 @@
 </a>
 
 **Papyros** is a free PDF reader and editor for Windows 10/11: read, annotate, sign, edit text and images, organize pages and convert to Word, Excel or PowerPoint. Everything runs on your computer; your documents are never uploaded.<br>
-[**Download for Windows →**](https://github.com/bmpapad81/papyros/releases/latest) · [Project page](https://github.com/bmpapad81/papyros)
+[**Download for Windows →**](https://github.com/bmpapad81/papyros/releases/latest) · [Android (beta)](https://github.com/bmpapad81/papyros/releases/tag/android-v0.1.0) · [Project page](https://github.com/bmpapad81/papyros)
 
 <table>
   <tr>
@@ -29,7 +29,7 @@
       <a href="https://github.com/bmpapad81/akordio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-akordio.svg"><img src="assets/card-akordio-light.svg" width="100%" alt="Akordio — chords in sync with the beat, for Android"></picture></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/bmpapad81/papyros"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-papyros-android.svg"><img src="assets/card-papyros-android-light.svg" width="100%" alt="Papyros for Android — coming soon"></picture></a>
+      <a href="https://github.com/bmpapad81/papyros/releases/tag/android-v0.1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-papyros-android.svg"><img src="assets/card-papyros-android-light.svg" width="100%" alt="Papyros for Android — beta 0.1.0"></picture></a>
     </td>
   </tr>
   <tr>
@@ -38,8 +38,8 @@
       <a href="https://github.com/bmpapad81/akordio/releases"><b>Get the APK →</b></a> · <a href="https://github.com/bmpapad81/akordio">Project page</a>
     </td>
     <td valign="top">
-      <b>Papyros for Android</b> brings the Papyros PDF tools to phones and tablets, with Share. <i>Coming soon.</i><br><br>
-      <a href="https://github.com/bmpapad81/papyros"><b>Follow on GitHub →</b></a>
+      <b>Papyros for Android</b> brings the Papyros PDF tools to phones and tablets: open with, annotate, sign, organize pages and share. <i>First beta, version 0.1.0.</i><br><br>
+      <a href="https://github.com/bmpapad81/papyros/releases/tag/android-v0.1.0"><b>Get the APK →</b></a> · <a href="https://github.com/bmpapad81/papyros">Project page</a>
     </td>
   </tr>
 </table>
@@ -48,7 +48,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/up-next.svg">
-  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (in progress), Akordio 0.5.5 with better chord recognition">
+  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (beta, in testing), Akordio 0.5.5 with better chord recognition">
 </picture>
 
 ## How I build
@@ -64,6 +64,6 @@
 
 ### 🇬🇷 Ελληνικά
 
-Είμαι ο Μπάμπης-Μάριος Παπαδόπουλος (bmousis). Στον ελεύθερο χρόνο μου φτιάχνω δωρεάν εφαρμογές που σέβονται την ιδιωτικότητά σου: το **Papyros** για τα PDF στα Windows (σύντομα και στο Android) και το **Akordio** για τις συγχορδίες των τραγουδιών στο Android. Χωρίς λογαριασμούς και χωρίς διαφημίσεις, και τα αρχεία σου μένουν στη συσκευή σου.
+Είμαι ο Μπάμπης-Μάριος Παπαδόπουλος (bmousis). Στον ελεύθερο χρόνο μου φτιάχνω δωρεάν εφαρμογές που σέβονται την ιδιωτικότητά σου: το **Papyros** για τα PDF στα Windows και στο Android (δοκιμαστική έκδοση) και το **Akordio** για τις συγχορδίες των τραγουδιών στο Android. Χωρίς λογαριασμούς και χωρίς διαφημίσεις, και τα αρχεία σου μένουν στη συσκευή σου.
 
 Επικοινωνία: [bmpapad81@gmail.com](mailto:bmpapad81@gmail.com)

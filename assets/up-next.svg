@@ -27,9 +27,9 @@
   <path d="M52 44V74" stroke="#30363d" stroke-width="2" stroke-dasharray="2 4"/>
   <circle cx="52" cy="38" r="4.5" fill="#f59e0b"/><circle cx="52" cy="38" r="4.5" fill="#f59e0b" class="pulse"/>
   <text x="70" y="43" class="s" font-size="15" font-weight="700" fill="#e6edf3">Papyros for Android</text>
-  <text x="228.3" y="43" class="s" font-size="14" fill="#8b949e">The Papyros PDF tools on phone and tablet, with Share.</text>
-  <g transform="translate(760.5 28)"><rect width="91.5" height="20" rx="10" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".5"/>
-  <text x="45.7" y="13.6" text-anchor="middle" class="s" font-size="9" font-weight="800" letter-spacing="1.2" fill="#f59e0b">IN PROGRESS</text></g><circle cx="52" cy="80" r="4.5" fill="#2dd4bf"/><circle cx="52" cy="80" r="4.5" fill="#2dd4bf" class="pulse"/>
+  <text x="228.3" y="43" class="s" font-size="14" fill="#8b949e">The first beta is out. Testing on phones and tablets.</text>
+  <g transform="translate(770.7 28)"><rect width="81.3" height="20" rx="10" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".5"/>
+  <text x="40.6" y="13.6" text-anchor="middle" class="s" font-size="9" font-weight="800" letter-spacing="1.2" fill="#f59e0b">IN TESTING</text></g><circle cx="52" cy="80" r="4.5" fill="#2dd4bf"/><circle cx="52" cy="80" r="4.5" fill="#2dd4bf" class="pulse"/>
   <text x="70" y="85" class="s" font-size="15" font-weight="700" fill="#e6edf3">Akordio 0.5.5</text>
   <text x="181.1" y="85" class="s" font-size="14" fill="#8b949e">Better chord recognition: an AI model plus the classic method.</text>
   <g transform="translate(752.5 70)"><rect width="99.5" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".5"/>
