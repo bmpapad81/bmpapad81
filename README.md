@@ -20,7 +20,7 @@
   </picture>
 </a>
 
-**Papyros** is a free PDF reader and editor for Windows 10/11: read, annotate, sign, edit text and images, organize pages, convert to Word, Excel or PowerPoint, and turn images or PDFs into CAD drawings (DXF). Everything runs on your computer; your documents are never uploaded. <i>Version 1.8.0.</i><br>
+**Papyros** is a free PDF reader and editor for Windows 10/11: read, annotate, sign, edit text and images, organize pages, convert to Word, Excel or PowerPoint, and turn images, maps or PDFs into CAD drawings (DXF). Everything runs on your computer; your documents are never uploaded. <i>Version 1.8.1.</i><br>
 [**Download for Windows →**](https://github.com/bmpapad81/papyros/releases/latest) · [Project page](https://github.com/bmpapad81/papyros)
 
 <table>
