@@ -20,7 +20,7 @@
   </picture>
 </a>
 
-**Papyros** is a free PDF reader and editor for Windows 10/11: read, annotate, sign, edit text and images, organize pages and convert to Word, Excel or PowerPoint. Everything runs on your computer; your documents are never uploaded.<br>
+**Papyros** is a free PDF reader and editor for Windows 10/11: read, annotate, sign, edit text and images, organize pages, convert to Word, Excel or PowerPoint, and turn images or PDFs into CAD drawings (DXF). Everything runs on your computer; your documents are never uploaded. <i>Version 1.8.0.</i><br>
 [**Download for Windows →**](https://github.com/bmpapad81/papyros/releases/latest) · [Project page](https://github.com/bmpapad81/papyros)
 
 <table>
@@ -29,7 +29,7 @@
       <a href="https://github.com/bmpapad81/akordio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-akordio.svg"><img src="assets/card-akordio-light.svg" width="100%" alt="Akordio — chords in sync with the beat, for Android"></picture></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/bmpapad81/papyros-android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-papyros-android.svg"><img src="assets/card-papyros-android-light.svg" width="100%" alt="Papyros for Android — beta 0.1.0"></picture></a>
+      <a href="https://github.com/bmpapad81/papyros-android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-papyros-android.svg"><img src="assets/card-papyros-android-light.svg" width="100%" alt="Papyros for Android — beta 0.5.0"></picture></a>
     </td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@
       <a href="https://github.com/bmpapad81/akordio/releases"><b>Get the APK →</b></a> · <a href="https://github.com/bmpapad81/akordio">Project page</a>
     </td>
     <td valign="top">
-      <b>Papyros for Android</b> is the PDF reader and editor for phones and tablets: open with, annotate, sign, organize pages and share. <i>First beta, version 0.1.0.</i><br><br>
+      <b>Papyros for Android</b> is the PDF reader and editor for phones and tablets: open PDF, Word, Excel, PowerPoint and DXF files, sign and send by email, ready-made tasks, images and PDFs to DXF. <i>Beta, version 0.5.0.</i><br><br>
       <a href="https://github.com/bmpapad81/papyros-android/releases"><b>Get the APK →</b></a> · <a href="https://github.com/bmpapad81/papyros-android">Project page</a>
     </td>
   </tr>
@@ -48,7 +48,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/up-next.svg">
-  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (beta, in testing), Akordio 0.5.5 with better chord recognition">
+  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (beta 0.5, in testing), Akordio 0.5.5 with better chord recognition">
 </picture>
 
 ## How I build
