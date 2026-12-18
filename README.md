@@ -48,7 +48,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/up-next.svg">
-  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (beta 0.5, in testing), Akordio 0.5.5 with better chord recognition">
+  <img src="assets/up-next-light.svg" width="100%" alt="Up next: Papyros for Android (beta 0.5, in testing), Akordio 0.6.0 with a new look and chords from the microphone">
 </picture>
 
 ## How I build
